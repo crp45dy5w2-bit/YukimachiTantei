@@ -65,3 +65,7 @@ xcodebuild -project YukimachiTantei.xcodeproj -scheme YukimachiTantei -configura
 ## ライセンス
 
 [MIT License](LICENSE)
+
+---
+
+<p align="center"><sub>POWERED BY CLAUDE CODE</sub></p>
